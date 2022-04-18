@@ -1,12 +1,16 @@
 # Welcome to the CI/CD wiki!
 # Pipeline overview
-#Git Procedures
+# Git Procedures
 
 ### Forking
 First step to interact with the repository is to make a fork of it, and then clone it to a local directory.
 
 ### Keeping your fork up to date
-Your fork should be kept up to date with the parent repository but fetching upstream daily. This is important so that you can fetch any fixes made by the other teams and ensures your code will work when you make a pull request.
+Your fork should be kept up to date with the parent repository by fetching upstream daily. This is important so that you can fetch any fixes made by the other teams and ensures your code will work when you make a pull request. 
+
+Use the following commands:
+`git fetch --all`
+`git pull upstream develop`
 
 ### Committing changes
 Changes made in your local clone of the repo should be constantly committed with descriptions of the changes.
