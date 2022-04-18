@@ -8,8 +8,8 @@ First step to interact with the repository is to make a fork of it, and then clo
 ### Keeping your fork up to date
 Your fork should be kept up to date with the parent repository by fetching upstream daily. This is important so that you can fetch any fixes made by the other teams and ensures your code will work when you make a pull request. 
 
-Use the following commands:
-`git fetch --all`
+Use: 
+`git fetch --all` and then:
 `git pull upstream develop`
 
 ### Committing changes
